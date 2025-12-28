@@ -1,0 +1,15 @@
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+transformers==4.36.2
+datasets>=2.19.0
+accelerate>=0.33.0
+scikit-learn>=1.4.0
+pandas>=2.1.0
+numpy>=1.26.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
+soundfile>=0.12.1
+einops>=0.7.0
+matplotlib>=3.8.0
+scipy>=1.11.0

@@ -1,0 +1,6 @@
+audio_path,text,label,split,subject_id
+data/sample_audio/sample_01.wav,"我最近感觉很累，对什么都没兴趣。",1,train,subject_01
+data/sample_audio/sample_02.wav,"今天天气不错，心情还行。",0,train,subject_02
+data/sample_audio/sample_03.wav,"总是失眠，睡不着。",1,val,subject_03
+data/sample_audio/sample_04.wav,"工作很顺利。",0,test,subject_04
+

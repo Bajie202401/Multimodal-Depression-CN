@@ -1,0 +1,15 @@
+labels_csv: "path/to/CMDC_labels.csv"
+columns:
+  filename: "filename"
+  text: "transcript"
+  label: "label"
+  split: "split"
+  speaker: "speaker"
+rules:
+  infer_split_by_prefix:
+    enabled: false
+    train_prefixes: []
+    val_prefixes: []
+    test_prefixes: []
+audio_root: "path/to/CMDC/wavs"
+out_csv: "data/cmdc_manifest.csv"

@@ -1,0 +1,39 @@
+task: "binary"
+
+data:
+  manifest_csv: "data/cmdc_manifest.csv"
+  audio_column: "audio_path"
+  text_column: "text"
+  label_column: "label"
+  split_column: "split"
+  speaker_column: "speaker"
+  sample_rate: 16000
+  max_audio_seconds: 15
+  use_audio: true
+  use_text: true
+
+models:
+  audio_model_name: "jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-CN"
+  text_model_name: "hfl/chinese-roberta-wwm-ext"
+  fusion: "late"
+  modality_dropout_p: 0.3
+  freeze_audio_encoder: false
+  freeze_text_encoder: false
+
+training:
+  seed: 92
+  output_dir: "outputs"
+  num_epochs: 10
+  batch_size: 8
+  lr: 0.00002
+  weight_decay: 0.01
+  grad_accum_steps: 2
+  num_workers: 4
+  fp16: true
+  class_weight: "auto"
+  val_every_steps: 200
+  save_top_k: 1
+  early_stop_patience: 5
+
+evaluation:
+  threshold: 0.5
